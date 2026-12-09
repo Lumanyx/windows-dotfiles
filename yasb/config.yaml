@@ -11,7 +11,7 @@ glazewm:
 bars:
   primary-bar:
     enabled: true
-    screens: ["*"]
+    screens: ["M28U (1)", "M28U (2)", "M28U (3)"]
     class_name: "yasb-bar"
     alignment:
       position: "top"
@@ -42,6 +42,7 @@ bars:
       - "glazewm_workspaces"
       center:
       - "clock"
+      # - "active_window"
       right:
       - "microphone"
       - "volume"
